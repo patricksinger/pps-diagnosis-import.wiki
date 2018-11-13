@@ -1,1 +1,4 @@
-WI PPS Diagnosis Data Import Tool Download Location - [https://github.com/patricksinger/pps-diagnosis-import/raw/master/docs/dist/pps-diagnosis-import-win32-x64.zip](https://github.com/patricksinger/pps-diagnosis-import/raw/master/docs/dist/pps-diagnosis-import-win32-x64.zip)
+WI PPS Diagnosis Video Implementation Guide - [https://netsmartcares.force.com/s/contentdocument/0690g000004fIbFAAU](https://netsmartcares.force.com/s/contentdocument/0690g000004fIbFAAU)
+
+WI PPS Diagnosis Data Import Tool Download Location - [https://netsmartcares.force.com/s/contentdocument/0690g000004fIa7AAE]
+(https://netsmartcares.force.com/s/contentdocument/0690g000004fIa7AAE)
